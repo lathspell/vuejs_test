@@ -1,0 +1,23 @@
+{
+  "name": "vue_test",
+  "version": "1.0.0",
+  "description": "Playing with Vue.js",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">= 24.0.0"
+  },
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.5.26"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.3",
+    "vite": "^7.3.1"
+  }
+}

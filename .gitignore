@@ -1,0 +1,8 @@
+# Vue
+/dist/
+
+# NodeJS
+/node_modules/
+
+# IDE
+/.idea

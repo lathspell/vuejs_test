@@ -1,0 +1,21 @@
+= Vue Tutorial
+
+See https://vuejs.org/tutorial/
+
+== Build and run
+
+Initially install all dependencies:
+
+    npm ci
+
+Start the "vite" development web server:
+
+    npm run dev
+
+Open Browser:
+
+    open http://localhost:5173/
+
+When using the IDEs preview or "open browser" features, be sure that it always opens
+the "index.html" and not e.g. "/App.vue" or similar, which would not initialize the
+web application correctly.
